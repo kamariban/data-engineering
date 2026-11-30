@@ -3,8 +3,7 @@ import pyarrow
 
 
 #NYC Taxi Trips
-
-file = "/Users/kamari/Documents/project_info/yellow_tripdata_2026-APRIL.parquet"
+file = "/Users/kamari/Documents/project_info/yellow_tripdata_2026-JAN.parquet"
 
 data = pd.read_parquet(file)
 
