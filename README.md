@@ -14,7 +14,7 @@ Projects may include:
 - Distributed data processing with PySpark
 - Workflow orchestration and automation with Apache Airflow
 - Cloud-based data lakes using AWS
-- Data cataloging and SQL-based analytics
+- SQL analytics
 - Data aggregation and visualization
 
 
