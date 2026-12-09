@@ -5,15 +5,18 @@ The goal is to gain experience across the entire data lifecycle, from raw data i
 
 ## What’s in here
 
-Some are more complete than others since this repo also tracks my learning process.
+Contains projects at different stages of development to track my learning process as I explore new data engineering tools and practices.
 
 Projects may include:
-- Data cleaning and validation
-- Data analysis 
-- Working with real-world messy datasets
-- Basic visualizations
-- SQL queries and data extraction
+- ETL pipeline development
+- Data ingestion and extraction
+- Data cleaning, transformation, and validation
+- Distributed data processing with PySpark
+- Workflow orchestration and automation with Apache Airflow
+- Cloud-based data lakes using AWS
+- Data cataloging and SQL-based analytics
+- Data aggregation and visualization
+
 
 ## Goal
-
-To build stronger, more consistent data analysis skills over time.
+To strengthen my data engineering skills by building scalable and automated data pipelines while gaining practical experience with cloud infrastructure, distributed processing, and modern data architectures.
