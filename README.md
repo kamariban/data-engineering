@@ -1,7 +1,7 @@
 # Data Engineering Projects
-This repo is where I’m working on improving my data analysis skills through small projects using pandas and SQL.
+This repo is where I’m working on improving my data engineering skills through hands-on projects using real-world datasets, Python, SQL, PySpark, Apache Airflow, and AWS.
 
-The goal isn’t just to complete projects, but to get better at the full process — cleaning, validating, and visualizing data, analyzing trends, and explaining results clearly.
+The goal is to gain experience across the entire data lifecycle, from raw data ingestion and cleaning to automated ETL pipelines, cloud storage, data transformation, and analytics.
 
 ## What’s in here
 
